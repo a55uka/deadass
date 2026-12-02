@@ -8,8 +8,8 @@ port = 24680
 poll_interval_ms = 33
 
 [globals]
-local_pawn = "0x3496bc8"
-entity_system = "0x3eb4af8"
+local_pawn = "0x3496a48"
+entity_system = "0x3eb35f8"
 
 [entity_list]
 chunk_array = "0x10"

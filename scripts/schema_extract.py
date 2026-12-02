@@ -29,8 +29,8 @@ import argparse, bisect, os, struct, subprocess, sys
 
 # Fallbacks used only when auto-discovery cannot run (e.g. pawn discovery
 # needs a live match). Update after a fresh dump if you skip discovery.
-KNOWN_PAWN_GLOBAL = 0x3496bc8
-KNOWN_ES_GLOBAL = 0x3eb4af8
+KNOWN_PAWN_GLOBAL = 0x3496a48
+KNOWN_ES_GLOBAL = 0x3eb35f8
 
 parser = argparse.ArgumentParser(description=__doc__.splitlines()[0])
 parser.add_argument("--static", metavar="CLIENT_DLL",
